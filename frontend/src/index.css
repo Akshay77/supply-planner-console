@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+/* Internal-tool defaults */
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: rgb(248 250 252); /* slate-50 */
+  color: rgb(15 23 42); /* slate-900 */
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji",
+    "Segoe UI Emoji";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Slightly more “production” focus styling without changing the overall aesthetic */
+:where(a, button, input, select, textarea):focus-visible {
+  outline: 2px solid rgb(59 130 246); /* blue-500 */
+  outline-offset: 2px;
+}
